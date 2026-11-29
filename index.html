@@ -9,7 +9,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13151a">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet" />
 <link id="appFavicon" rel="icon" type="image/svg+xml" href="">
 <link id="appAppleIcon" rel="apple-touch-icon" href="">
 <script>
@@ -172,7 +172,7 @@ body{
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
   background:var(--surface);color:var(--tx);
   border:1px solid var(--border);border-radius:14px;
-  padding:10px 15px;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;
+  padding:10px 15px;font-size:calc(13px*var(--ts,1));font-weight:600;font-family:inherit;cursor:pointer;
   box-shadow:var(--shadow-out-sm);
   transition:transform .12s ease,box-shadow .15s ease,color .15s ease
 }
@@ -186,16 +186,16 @@ body{
   box-shadow:0 6px 16px var(--gold-glow)
 }
 .btn-primary:active{filter:brightness(.95);box-shadow:0 3px 10px var(--gold-glow)}
-.btn-sm{padding:6px 11px;font-size:11.5px;border-radius:11px}.btn-block{width:100%}
+.btn-sm{padding:6px 11px;font-size:calc(11.5px*var(--ts,1));border-radius:11px}.btn-block{width:100%}
 
 input{
   width:100%;background:var(--surface);color:var(--tx);
   border:1px solid var(--border);border-radius:13px;
-  padding:11px 13px;font-size:15px;font-family:inherit;
+  padding:11px 13px;font-size:calc(15px*var(--ts,1));font-family:inherit;
   box-shadow:var(--shadow-in-sm);outline:none;transition:border-color .15s
 }
 input:focus{border-color:var(--accent)}
-label{display:block;font-size:10.5px;color:var(--tx2);margin-bottom:6px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+label{display:block;font-size:calc(10.5px*var(--ts,1));color:var(--tx2);margin-bottom:6px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
 
 /* Top Bar Mengambang Bergaya Aurelia */
 header{
@@ -217,15 +217,15 @@ header{
   display:flex;align-items:center;justify-content:center;
   box-shadow:0 3px 10px var(--gold-glow);flex-shrink:0
 }
-.brand h1{font-size:14px;font-weight:800;letter-spacing:.02em;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand span{font-size:11px;color:var(--tx2);display:block;margin-top:1px}
+.brand h1{font-size:calc(14px*var(--tsc,1));font-weight:800;letter-spacing:.02em;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{font-size:calc(11px*var(--tsc,1));color:var(--tx2);display:block;margin-top:1px}
 .header-right{display:flex;align-items:center;gap:7px;flex-shrink:0}
 .status-pill{
   display:inline-flex;align-items:center;justify-content:center;gap:5px;
   padding:7px 10px;border-radius:11px;
   background:var(--surface);border:1px solid var(--border);
   box-shadow:var(--shadow-out-sm);
-  font-size:11px;font-weight:700;color:var(--tx);cursor:pointer;
+  font-size:calc(11px*var(--tsc,1));font-weight:700;color:var(--tx);cursor:pointer;
   transition:transform .12s,box-shadow .15s
 }
 .status-pill:active{transform:scale(.96);box-shadow:var(--shadow-in-sm)}
@@ -235,7 +235,7 @@ header{
 main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .section{display:none}.section.active{display:block;animation:fade .2s ease}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-.section-title{font-size:16px;font-weight:800;letter-spacing:-.01em;margin-bottom:14px}
+.section-title{font-size:calc(16px*var(--ts,1));font-weight:800;letter-spacing:-.01em;margin-bottom:14px}
 
 .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
@@ -244,12 +244,12 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   border-radius:14px;padding:10px 6px;text-align:center;
   box-shadow:var(--shadow-out-sm)
 }
-.stat-val{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums}
-.stat-lbl{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tx2);margin-top:2px}
+.stat-val{font-size:calc(16px*var(--tsc,1));font-weight:800;font-variant-numeric:tabular-nums}
+.stat-lbl{font-size:calc(10px*var(--tsc,1));font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tx2);margin-top:2px}
 
 .badge{
   display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:9px;
-  font-size:11px;font-weight:700;
+  font-size:calc(11px*var(--ts,1));font-weight:700;
   background:var(--surface);border:1px solid var(--border);
   box-shadow:var(--shadow-in-sm);color:var(--tx2)
 }
@@ -265,7 +265,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   padding:7px 13px;border-radius:11px;
   background:var(--surface);border:1px solid var(--border);
   box-shadow:var(--shadow-out-sm);
-  color:var(--tx2);font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer;
+  color:var(--tx2);font-size:calc(12px*var(--ts,1));font-weight:600;white-space:nowrap;cursor:pointer;
   transition:all .15s ease
 }
 .pill.active{
@@ -279,7 +279,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .quiz-option{
   width:100%;text-align:left;padding:13px 14px;border-radius:14px;
   background:var(--elev);border:1px solid var(--border);color:var(--tx);
-  font-size:13.5px;font-weight:600;margin-bottom:9px;cursor:pointer;
+  font-size:calc(13.5px*var(--ts,1));font-weight:600;margin-bottom:9px;cursor:pointer;
   display:flex;align-items:center;gap:10px;
   box-shadow:var(--shadow-out-sm);transition:transform .1s,border-color .15s
 }
@@ -288,9 +288,9 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .quiz-option.correct{background:var(--ok);color:#fff;border-color:var(--ok);box-shadow:none}
 .quiz-option.wrong{background:var(--bad);color:#fff;border-color:var(--bad);box-shadow:none}
 .quiz-option:disabled{cursor:default}.quiz-option:disabled:not(.correct):not(.wrong){opacity:.55}
-.quiz-opt-letter{width:25px;height:25px;border-radius:8px;border:1px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
-.explain{font-size:12px;font-weight:700;margin:2px 0 6px;min-height:18px}
-.explain-note{font-size:12px;color:var(--tx2);background:var(--elev);border:1px solid var(--border);border-radius:12px;padding:9px 11px;margin-top:6px;display:none}
+.quiz-opt-letter{width:25px;height:25px;border-radius:8px;border:1px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-size:calc(11px*var(--tsc,1));font-weight:800;flex-shrink:0}
+.explain{font-size:calc(12px*var(--ts,1));font-weight:700;margin:2px 0 6px;min-height:18px}
+.explain-note{font-size:calc(12px*var(--ts,1));color:var(--tx2);background:var(--elev);border:1px solid var(--border);border-radius:12px;padding:9px 11px;margin-top:6px;display:none}
 
 /* Floating Pill Bottom Nav ala Aurelia Orb */
 .bottom-nav{
@@ -306,7 +306,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .nav-item{
   position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
   background:transparent;border:none;border-radius:13px;
-  color:var(--tx2);font-family:inherit;font-size:10.5px;font-weight:600;cursor:pointer;
+  color:var(--tx2);font-family:inherit;font-size:calc(10.5px*var(--tsc,1));font-weight:600;cursor:pointer;
   transition:all .15s ease
 }
 .nav-item.active{
@@ -317,7 +317,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .nav-badge{
   position:absolute;top:3px;right:calc(50% - 17px);min-width:15px;height:15px;padding:0 4px;
   border-radius:999px;background:linear-gradient(135deg,var(--gold-light),var(--accent));
-  color:#14120d;font-size:9px;font-weight:800;display:none;align-items:center;justify-content:center
+  color:#14120d;font-size:calc(9px*var(--tsc,1));font-weight:800;display:none;align-items:center;justify-content:center
 }
 .nav-badge.show{display:inline-flex}
 
@@ -339,18 +339,18 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   background:var(--elev);color:var(--tx);
   border:1px solid var(--accent);
   box-shadow:0 10px 25px rgba(0,0,0,.3);
-  padding:10px 16px;border-radius:14px;font-size:12.5px;font-weight:600;
+  padding:10px 16px;border-radius:14px;font-size:calc(12.5px*var(--ts,1));font-weight:600;
   display:none;max-width:90vw;text-align:center
 }
 .icon{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .coin-pill{
   display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:12px;
   background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-in-sm);
-  color:var(--accent);font-size:12px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums
+  color:var(--accent);font-size:calc(12px*var(--tsc,1));font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums
 }
 .pass-wrap{position:relative}
-.pass-toggle{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--tx2);font-size:11px;font-weight:700;cursor:pointer;padding:6px}
-.empty{text-align:center;color:var(--tx2);font-size:13px;padding:14px 0}
+.pass-toggle{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--tx2);font-size:calc(11px*var(--ts,1));font-weight:700;cursor:pointer;padding:6px}
+.empty{text-align:center;color:var(--tx2);font-size:calc(13px*var(--ts,1));padding:14px 0}
 .row{display:flex;justify-content:space-between;align-items:center}
 
 /* ===== TEKS UCAPAN BERJALAN (SEKALI JALAN SAMPAI HABIS, TIDAK BERULANG) ===== */
@@ -381,7 +381,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .running-ticker-track{
   display:inline-block;
   white-space:nowrap;
-  font-size:11.5px;font-weight:700;color:var(--accent);
+  font-size:calc(11.5px*var(--ts,1));font-weight:700;color:var(--accent);
   padding-left:100%;
   animation:marqueeOneShot var(--ticker-duration,32s) linear 1 forwards;
   will-change:transform
@@ -394,13 +394,13 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   display:inline-flex;align-items:center;gap:5px;flex-shrink:0
 }
 .running-ticker-timer{
-  font-size:10px;font-weight:800;font-variant-numeric:tabular-nums;
+  font-size:calc(10px*var(--tsc,1));font-weight:800;font-variant-numeric:tabular-nums;
   padding:2px 6px;border-radius:7px;
   background:rgba(224,176,75,.16);color:var(--accent)
 }
 .running-ticker-close{
   background:none;border:none;color:var(--tx3);
-  font-size:12px;font-weight:700;cursor:pointer;padding:2px 4px;line-height:1
+  font-size:calc(12px*var(--tsc,1));font-weight:700;cursor:pointer;padding:2px 4px;line-height:1
 }
 .running-ticker-close:hover{color:var(--tx)}
 
@@ -418,21 +418,21 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .tier-congrats-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:3px}
 .tier-congrats-tag{
   display:inline-flex;align-items:center;gap:5px;
-  font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;
+  font-size:calc(10px*var(--ts,1));font-weight:800;text-transform:uppercase;letter-spacing:.06em;
   color:var(--accent)
 }
-.tier-congrats-title{font-size:13.5px;font-weight:800;line-height:1.25;color:var(--tx)}
-.tier-congrats-msg{font-size:11.5px;color:var(--tx2);margin-top:2px;line-height:1.4}
+.tier-congrats-title{font-size:calc(13.5px*var(--ts,1));font-weight:800;line-height:1.25;color:var(--tx)}
+.tier-congrats-msg{font-size:calc(11.5px*var(--ts,1));color:var(--tx2);margin-top:2px;line-height:1.4}
 .tier-pill{
   display:inline-flex;align-items:center;gap:5px;
   padding:4px 10px;border-radius:10px;
   background:linear-gradient(135deg,var(--gold-light),var(--accent));
-  color:#14120d;font-size:11px;font-weight:800;
+  color:#14120d;font-size:calc(11px*var(--ts,1));font-weight:800;
   box-shadow:0 3px 10px var(--gold-glow);
   white-space:nowrap
 }
 .tier-next-box{margin-top:10px;padding-top:9px;border-top:1px dashed var(--border)}
-.tier-next-row{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--tx2);font-weight:600}
+.tier-next-row{display:flex;justify-content:space-between;align-items:center;font-size:calc(11px*var(--ts,1));color:var(--tx2);font-weight:600}
 .tier-next-row b{color:var(--tx);font-weight:700}
 
 /* ===== LEADERBOARD & PODIUM (SLATE + EMAS) ===== */
@@ -444,20 +444,20 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   color:#14120d;box-shadow:0 4px 12px var(--gold-glow);
   display:flex;flex-direction:column;align-items:center;justify-content:center
 }
-.lb-me-rank small{font-size:8.5px;font-weight:700;letter-spacing:.5px;opacity:.8}.lb-me-rank b{font-size:18px;font-weight:900;line-height:1.05}
-.lb-me-info{flex:1;min-width:0}.lb-me-info .n{font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lb-me-info .t{font-size:11px;color:var(--tx2);font-weight:600;margin-top:1px}
-.lb-me-coin{text-align:right}.lb-me-coin b{font-size:19px;font-weight:900;display:block;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}.lb-me-coin span{font-size:10px;color:var(--tx2);font-weight:700}
-.lb-me-gap{font-size:11.5px;color:var(--tx2);margin-top:10px}.lb-me-gap b{color:var(--tx)}
+.lb-me-rank small{font-size:calc(8.5px*var(--tsc,1));font-weight:700;letter-spacing:.5px;opacity:.8}.lb-me-rank b{font-size:calc(18px*var(--tsc,1));font-weight:900;line-height:1.05}
+.lb-me-info{flex:1;min-width:0}.lb-me-info .n{font-size:calc(14px*var(--ts,1));font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lb-me-info .t{font-size:calc(11px*var(--ts,1));color:var(--tx2);font-weight:600;margin-top:1px}
+.lb-me-coin{text-align:right}.lb-me-coin b{font-size:calc(19px*var(--ts,1));font-weight:900;display:block;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}.lb-me-coin span{font-size:calc(10px*var(--ts,1));color:var(--tx2);font-weight:700}
+.lb-me-gap{font-size:calc(11.5px*var(--ts,1));color:var(--tx2);margin-top:10px}.lb-me-gap b{color:var(--tx)}
 .lb-me-bar{height:6px;border-radius:999px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-in-sm);margin-top:6px;overflow:hidden}.lb-me-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold-dark),var(--gold-light))}
 
 .lb-stage{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:flex-end;gap:8px;padding:32px 8px 0;margin-bottom:14px;border-radius:16px;background:var(--surface);box-shadow:var(--shadow-in);overflow:visible;position:relative}
 .lb-slot{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;--c:var(--silv);position:relative;z-index:1}
 .lb-slot.r1{--c:var(--gold)}.lb-slot.r3{--c:var(--bron)}
-.lb-av{width:46px;height:46px;border-radius:50%;background:var(--elev);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;margin-bottom:6px;border:2.5px solid transparent;background:linear-gradient(var(--elev),var(--elev)) padding-box,linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 25%,var(--border))) border-box}
-.lb-slot.r1 .lb-av{width:54px;height:54px;font-size:17px}
-.lb-p-name{font-size:12px;font-weight:800;max-width:92px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lb-p-pts{font-size:11px;font-weight:700;color:var(--tx2);margin:1px 0 7px;font-variant-numeric:tabular-nums}
-.lb-ped{width:100%;display:flex;align-items:flex-start;justify-content:center;padding-top:7px;font-weight:900;font-size:17px;color:var(--c);border:1px solid transparent;border-top:3px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 18%,var(--elev)),var(--elev)) padding-box,linear-gradient(180deg,var(--c),var(--border)) border-box;border-bottom:none;border-radius:10px 10px 0 0}
+.lb-av{width:46px;height:46px;border-radius:50%;background:var(--elev);display:flex;align-items:center;justify-content:center;font-size:calc(14px*var(--ts,1));font-weight:800;margin-bottom:6px;border:2.5px solid transparent;background:linear-gradient(var(--elev),var(--elev)) padding-box,linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 25%,var(--border))) border-box}
+.lb-slot.r1 .lb-av{width:54px;height:54px;font-size:calc(17px*var(--ts,1))}
+.lb-p-name{font-size:calc(12px*var(--tsc,1));font-weight:800;max-width:92px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb-p-pts{font-size:calc(11px*var(--tsc,1));font-weight:700;color:var(--tx2);margin:1px 0 7px;font-variant-numeric:tabular-nums}
+.lb-ped{width:100%;display:flex;align-items:flex-start;justify-content:center;padding-top:7px;font-weight:900;font-size:calc(17px*var(--tsc,1));color:var(--c);border:1px solid transparent;border-top:3px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 18%,var(--elev)),var(--elev)) padding-box,linear-gradient(180deg,var(--c),var(--border)) border-box;border-bottom:none;border-radius:10px 10px 0 0}
 .lb-slot.r1 .lb-ped{height:68px}.lb-slot.r2 .lb-ped{height:52px}.lb-slot.r3 .lb-ped{height:40px}
 
 .lb-filter{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 6px;margin-bottom:8px;scrollbar-width:none}.lb-filter::-webkit-scrollbar{display:none}
@@ -472,14 +472,14 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   flex-shrink:0;width:26px;height:26px;border-radius:8px;
   background:var(--surface);box-shadow:var(--shadow-in-sm);
   display:flex;align-items:center;justify-content:center;
-  font-size:12px;font-weight:800;color:var(--tx2)
+  font-size:calc(12px*var(--tsc,1));font-weight:800;color:var(--tx2)
 }
 
 .lb-mid{flex:1;min-width:0}
-.lb-nm{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:5px}
-.lb-meta{font-size:11px;color:var(--tx2);font-weight:500;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb-nm{font-size:calc(13px*var(--ts,1));font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:5px}
+.lb-meta{font-size:calc(11px*var(--ts,1));color:var(--tx2);font-weight:500;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lb-tr{height:4px;border-radius:999px;background:var(--surface);margin-top:6px;overflow:hidden}.lb-tr i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold-dark),var(--gold-light))}
-.lb-sc{flex-shrink:0;text-align:right;font-variant-numeric:tabular-nums}.lb-sc b{font-size:14px;font-weight:800;display:block;line-height:1.1;color:var(--accent)}.lb-sc span{font-size:9.5px;color:var(--tx2);font-weight:700}
+.lb-sc{flex-shrink:0;text-align:right;font-variant-numeric:tabular-nums}.lb-sc b{font-size:calc(14px*var(--ts,1));font-weight:800;display:block;line-height:1.1;color:var(--accent)}.lb-sc span{font-size:calc(9.5px*var(--ts,1));color:var(--tx2);font-weight:700}
 
 /* ===== BORDER GRADIEN & ORNAMEN ===== */
 .lb-stage{border:2px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(135deg,var(--gold),color-mix(in srgb,var(--gold) 15%,var(--border)) 35%,var(--silv) 62%,var(--bron)) border-box}
@@ -503,14 +503,50 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 .lb-avs{flex-shrink:0;display:inline-flex;margin:0 2px}
 .hdr-av{background:none;border:none;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;width:40px;height:40px;flex-shrink:0;color:inherit}
 .fr-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 6px;margin-top:8px}
-.fr-tile{background:var(--elev);border:1.5px solid var(--border);border-radius:12px;padding:12px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:9px;cursor:pointer;font-size:9.5px;font-weight:700;color:var(--tx2);text-align:center;line-height:1.2}
+.fr-tile{background:var(--elev);border:1.5px solid var(--border);border-radius:12px;padding:12px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:9px;cursor:pointer;font-size:calc(9.5px*var(--tsc,1));font-weight:700;color:var(--tx2);text-align:center;line-height:1.2}
 .fr-tile.sel{border-color:var(--accent);background:var(--surface);color:var(--accent);box-shadow:var(--shadow-in-sm)}
-.ptr{position:fixed;left:50%;top:calc(68px + env(safe-area-inset-top,0px));transform:translate(-50%,-70px);opacity:0;visibility:hidden;z-index:90;background:linear-gradient(135deg,var(--gold-light),var(--accent));color:#14120d;padding:7px 14px;border-radius:999px;font-size:11px;font-weight:800;transition:transform .2s;pointer-events:none}
+.ptr{position:fixed;left:50%;top:calc(68px + env(safe-area-inset-top,0px));transform:translate(-50%,-70px);opacity:0;visibility:hidden;z-index:90;background:linear-gradient(135deg,var(--gold-light),var(--accent));color:#14120d;padding:7px 14px;border-radius:999px;font-size:calc(11px*var(--tsc,1));font-weight:800;transition:transform .2s;pointer-events:none}
 .ptr.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 .spin .icon{animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .zoom-range{padding:0;height:28px;box-shadow:none;border:none;background:transparent;accent-color:var(--accent)}
+
+/* ===== PENGATURAN TEKS ===== */
+:root{--ts:1;--tsc:1;--as:1;--lh:1.5}
+body{line-height:var(--lh);font-size:calc(16px*var(--ts))}
+#materiListContainer p,#pengumumanListContainer p,#playSoalTeks,.explain-note,.quiz-option span:last-child{line-height:var(--lh);overflow-wrap:anywhere}
+.ar-t{font-family:var(--arf,inherit);font-size:calc(1em*var(--as));font-weight:inherit}
+.quiz-option>span:last-child{min-width:0}
+.nav-item span:not(.nav-badge){max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn,.pill{max-width:100%}
+.brand>div{min-width:0}
+.row{flex-wrap:wrap;column-gap:8px;row-gap:6px}.row>div{min-width:0;max-width:100%}.row>div:has(>.btn){flex-wrap:wrap}
+#btnTeks{font-weight:800;min-height:30px}
+.ts-row{margin-bottom:14px}.ts-row label{display:flex;justify-content:space-between;gap:8px}.ts-row output{color:var(--accent)}
+.ts-row input[type=range]{padding:0;height:34px;box-shadow:none;border:none;background:transparent;accent-color:var(--accent)}
+.ts-row select{width:100%;background:var(--surface);color:var(--tx);border:1px solid var(--border);border-radius:13px;padding:11px 13px;font-size:16px;font-family:inherit;box-shadow:var(--shadow-in-sm)}
+.ts-preview{padding:12px;margin-bottom:14px;line-height:var(--lh);font-size:calc(13px*var(--ts));max-height:30vh;overflow:auto}
+@media(max-width:400px){#syncLabel{display:none}}
+@media(max-width:360px){header{padding:10px 9px}header .header-right{gap:4px}header .status-pill{padding:6px 7px}header .brand{gap:6px}.brand h1{font-size:12px}.brand span{font-size:10px}}
 </style>
+<script>
+const TEKS_KEY = "bh_pengaturan_teks", TEKS_AWAL = { ukuran: 1, arab: 1.2, jarak: 1.5, font: "" };
+function bacaTeks() {
+  let d = {};
+  try { d = JSON.parse(localStorage.getItem(TEKS_KEY) || "{}") || {}; } catch (e) {}
+  const batas = (v, a, b, def) => Number.isFinite(+v) && v !== "" && v !== null && v !== undefined ? Math.min(b, Math.max(a, +v)) : def;
+  return { ukuran: batas(d.ukuran, .85, 1.6, 1), arab: batas(d.arab, 1, 2, 1.2), jarak: batas(d.jarak, 1.3, 2.4, 1.5), font: ["Amiri", "Noto Naskh Arabic", "Scheherazade New"].includes(d.font) ? d.font : "" };
+}
+function terapkanTeks(t) {
+  const r = document.documentElement.style;
+  r.setProperty("--ts", t.ukuran);
+  r.setProperty("--tsc", Math.min(t.ukuran, 1.15));
+  r.setProperty("--as", t.arab);
+  r.setProperty("--lh", t.jarak);
+  if (t.font) r.setProperty("--arf", `"${t.font}"`); else r.removeProperty("--arf");
+}
+terapkanTeks(bacaTeks());
+</script>
 </head>
 <body>
 <div id="toast" class="toast"></div>
@@ -519,7 +555,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 <div id="loginScreen" class="login-screen"><div class="login-box"><div class="neu-card" style="padding:22px">
   <div class="row" style="justify-content:flex-start;gap:12px;margin-bottom:16px">
     <div class="brand-icon" style="width:44px;height:44px"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-    <div><h1 style="font-size:18px;font-weight:800">BUSTANUL <span class="gold-text">HADI</span></h1><span style="font-size:12px;color:var(--tx2)">Portal Santri & Game Kuis</span></div>
+    <div><h1 style="font-size:calc(18px*var(--ts,1));font-weight:800">BUSTANUL <span class="gold-text">HADI</span></h1><span style="font-size:calc(12px*var(--ts,1));color:var(--tx2)">Portal Santri & Game Kuis</span></div>
   </div>
   <label for="loginNamaInput">Nama Santri</label>
   <input type="text" id="loginNamaInput" placeholder="Ketik nama Anda (contoh: Aswir)" autocomplete="off" autocapitalize="words" style="margin-bottom:10px">
@@ -527,14 +563,14 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   <div class="pass-wrap" style="margin-bottom:12px"><input type="password" id="loginPassword" placeholder="Masukkan sandi (awal: 1234)"><button type="button" class="pass-toggle" data-toggle="loginPassword">Lihat</button></div>
   <div id="loginKoinPreview" class="neu-inset row" style="padding:11px 12px;margin-bottom:14px"></div>
   <button type="button" class="btn btn-primary btn-block" id="btnLogin">Masuk Portal Santri</button>
-  <div style="font-size:11px;color:var(--tx3);text-align:center;margin-top:10px">Sandi awal: <strong>1234</strong> (ubah di menu Beranda setelah masuk)</div>
+  <div style="font-size:calc(11px*var(--ts,1));color:var(--tx3);text-align:center;margin-top:10px">Sandi awal: <strong>1234</strong> (ubah di menu Beranda setelah masuk)</div>
   <button type="button" class="btn btn-sm btn-block btn-install" style="display:none;margin-top:12px">Pasang di layar utama</button>
 </div></div></div>
 
 <!-- UBAH SANDI -->
 <div id="modalUbahSandi" class="modal-backdrop"><div class="modal-box">
-  <div class="row" style="margin-bottom:12px"><h3 style="font-size:16px;font-weight:800">Ubah Sandi Akun</h3><button type="button" class="btn btn-sm" id="btnTutupSandi">Tutup</button></div>
-  <p style="font-size:12px;color:var(--tx2);margin-bottom:12px">Ganti sandi pribadi agar koin dan progres kuis tetap aman.</p>
+  <div class="row" style="margin-bottom:12px"><h3 style="font-size:calc(16px*var(--ts,1));font-weight:800">Ubah Sandi Akun</h3><button type="button" class="btn btn-sm" id="btnTutupSandi">Tutup</button></div>
+  <p style="font-size:calc(12px*var(--ts,1));color:var(--tx2);margin-bottom:12px">Ganti sandi pribadi agar koin dan progres kuis tetap aman.</p>
   <label>Sandi Lama</label><div class="pass-wrap" style="margin-bottom:10px"><input type="password" id="oldPassInput" placeholder="Sandi saat ini"><button type="button" class="pass-toggle" data-toggle="oldPassInput">Lihat</button></div>
   <label>Sandi Baru</label><div class="pass-wrap" style="margin-bottom:10px"><input type="password" id="newPassInput" placeholder="Minimal 4 karakter"><button type="button" class="pass-toggle" data-toggle="newPassInput">Lihat</button></div>
   <label>Konfirmasi Sandi Baru</label><div class="pass-wrap" style="margin-bottom:14px"><input type="password" id="confirmPassInput" placeholder="Ulangi sandi baru"><button type="button" class="pass-toggle" data-toggle="confirmPassInput">Lihat</button></div>
@@ -543,9 +579,9 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 
 <!-- RESET POIN SENDIRI -->
 <div id="modalResetPoin" class="modal-backdrop"><div class="modal-box">
-  <div class="row" style="margin-bottom:12px"><h3 style="font-size:16px;font-weight:800">Reset Poin Saya</h3><button type="button" class="btn btn-sm" id="btnTutupReset">Tutup</button></div>
-  <p style="font-size:12px;color:var(--tx2);margin-bottom:12px">Poin kuismu akan dikembalikan ke 0 dan namamu keluar dari klasemen sampai bermain lagi. Tindakan ini tidak bisa dibatalkan.</p>
-  <div class="neu-inset row" style="padding:11px 12px;margin-bottom:12px"><span style="font-size:12px;color:var(--tx2)">Poin sekarang</span><strong class="gold-text" id="resetPoinSaatIni">0 Koin</strong></div>
+  <div class="row" style="margin-bottom:12px"><h3 style="font-size:calc(16px*var(--ts,1));font-weight:800">Reset Poin Saya</h3><button type="button" class="btn btn-sm" id="btnTutupReset">Tutup</button></div>
+  <p style="font-size:calc(12px*var(--ts,1));color:var(--tx2);margin-bottom:12px">Poin kuismu akan dikembalikan ke 0 dan namamu keluar dari klasemen sampai bermain lagi. Tindakan ini tidak bisa dibatalkan.</p>
+  <div class="neu-inset row" style="padding:11px 12px;margin-bottom:12px"><span style="font-size:calc(12px*var(--ts,1));color:var(--tx2)">Poin sekarang</span><strong class="gold-text" id="resetPoinSaatIni">0 Koin</strong></div>
   <label>Masukkan sandi untuk konfirmasi</label>
   <div class="pass-wrap" style="margin-bottom:14px"><input type="password" id="resetPassInput" placeholder="Sandi akun kamu"><button type="button" class="pass-toggle" data-toggle="resetPassInput">Lihat</button></div>
   <button type="button" class="btn btn-primary btn-block" id="btnKonfirmasiReset">Ya, Reset Poin Saya</button>
@@ -553,15 +589,15 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 
 <!-- PROFIL: FOTO & BINGKAI -->
 <div id="modalProfil" class="modal-backdrop"><div class="modal-box" style="max-height:92vh;overflow-y:auto">
-  <div class="row" style="margin-bottom:6px"><h3 style="font-size:16px;font-weight:800">Foto & Bingkai Profil</h3><button type="button" class="btn btn-sm" id="btnTutupProfil">Tutup</button></div>
-  <div style="text-align:center;padding:30px 0 4px"><div id="profPreview" style="display:inline-block"></div><div id="profFrameName" class="gold-text" style="font-size:12px;font-weight:800;margin-top:10px"></div></div>
+  <div class="row" style="margin-bottom:6px"><h3 style="font-size:calc(16px*var(--ts,1));font-weight:800">Foto & Bingkai Profil</h3><button type="button" class="btn btn-sm" id="btnTutupProfil">Tutup</button></div>
+  <div style="text-align:center;padding:30px 0 4px"><div id="profPreview" style="display:inline-block"></div><div id="profFrameName" class="gold-text" style="font-size:calc(12px*var(--ts,1));font-weight:800;margin-top:10px"></div></div>
   <div style="display:flex;gap:8px;margin:10px 0">
     <button type="button" class="btn btn-primary" style="flex:1" id="btnPilihFoto">Pilih Foto</button>
     <button type="button" class="btn" id="btnHapusFoto">Hapus Foto</button>
   </div>
   <input type="file" id="profFile" accept="image/*" hidden>
   <div id="profEditor" style="display:none;text-align:center;margin-bottom:10px">
-    <p style="font-size:11px;color:var(--tx2);margin-bottom:8px">Geser foto untuk mengatur posisi, gunakan slider untuk memperbesar. Ukuran foto bebas, otomatis dikecilkan.</p>
+    <p style="font-size:calc(11px*var(--ts,1));color:var(--tx2);margin-bottom:8px">Geser foto untuk mengatur posisi, gunakan slider untuk memperbesar. Ukuran foto bebas, otomatis dikecilkan.</p>
     <canvas id="profCanvas" width="240" height="240" style="width:240px;max-width:100%;border-radius:16px;touch-action:none;background:var(--bg);border:1px solid var(--border)"></canvas>
     <input type="range" id="profZoom" class="zoom-range" min="1" max="4" step="0.01" value="1" style="margin-top:8px" aria-label="Perbesar foto">
   </div>
@@ -570,11 +606,21 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
   <button type="button" class="btn btn-primary btn-block" id="btnSimpanProfil" style="margin-top:14px">Simpan Profil</button>
 </div></div>
 
+<!-- PENGATURAN TEKS -->
+<div id="modalTeks" class="modal-backdrop"><div class="modal-box" role="dialog" aria-label="Atur teks" style="max-height:92vh;overflow-y:auto">
+  <div class="row" style="margin-bottom:12px"><h3 style="font-size:calc(16px*var(--tsc,1));font-weight:800">Atur Teks</h3><button type="button" class="btn btn-sm" id="btnTutupTeks">Tutup</button></div>
+  <div class="neu-inset ts-preview">Ilmu sharaf membahas perubahan bentuk kata, contohnya <span class="ar-t">نَصَرَ يَنْصُرُ نَصْرًا</span> (menolong).</div>
+  <div class="ts-row"><label for="tsUkuran">Ukuran teks<output id="tsUkuranVal"></output></label><input type="range" id="tsUkuran" min="0.85" max="1.6" step="0.05"></div><div class="ts-row"><label for="tsArab">Ukuran huruf Arab<output id="tsArabVal"></output></label><input type="range" id="tsArab" min="1" max="2" step="0.1"></div><div class="ts-row"><label for="tsJarak">Jarak baris<output id="tsJarakVal"></output></label><input type="range" id="tsJarak" min="1.3" max="2.4" step="0.1"></div>
+  <div class="ts-row"><label for="tsFont">Jenis huruf Arab</label><select id="tsFont"><option value="">Bawaan perangkat</option><option>Amiri</option><option>Noto Naskh Arabic</option><option>Scheherazade New</option></select></div>
+  <button type="button" class="btn btn-block" id="btnResetTeks">Kembalikan ke awal</button>
+</div></div>
+
 <header>
   <div class="brand"><button type="button" class="hdr-av" id="headerAvatar" data-profopen="1" aria-label="Profil"><span class="brand-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span></button>
     <div><h1 id="headerSantriName">Santri</h1><span id="headerSantriKelas">BUSTANUL HADI</span></div></div>
   <div class="header-right">
     <div class="coin-pill" data-goto="kuis" title="Total Koin Emas"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg><span id="headerCoinCount">0</span></div>
+    <button type="button" class="status-pill" id="btnTeks" aria-label="Atur teks">Aa</button>
     <button type="button" class="status-pill" id="btnRefresh" aria-label="Muat ulang"><svg class="icon" style="width:14px;height:14px" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.5 15a9 9 0 1 1-2.1-9.4L23 10"/></svg></button>
     <button type="button" class="status-pill" id="btnSync"><span id="syncDot" class="status-dot"></span><span id="syncLabel">Lokal</span></button>
   </div>
@@ -589,7 +635,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 
       <div class="row" style="justify-content:flex-start;gap:16px;margin-bottom:12px;padding:6px 4px 0">
         <button type="button" class="hdr-av" id="berandaAvatar" data-profopen="1" style="width:84px;height:84px" aria-label="Ubah foto dan bingkai"></button>
-        <div style="min-width:0"><div style="font-size:12px;color:var(--tx2);font-weight:600;margin-bottom:8px">Foto & bingkai profilmu</div><button type="button" class="btn btn-sm" data-profopen="1">Ubah Foto & Bingkai</button></div>
+        <div style="min-width:0"><div style="font-size:calc(12px*var(--ts,1));color:var(--tx2);font-weight:600;margin-bottom:8px">Foto & bingkai profilmu</div><button type="button" class="btn btn-sm" data-profopen="1">Ubah Foto & Bingkai</button></div>
       </div>
 
       <div class="row" style="align-items:flex-start;gap:8px;margin-bottom:12px">
@@ -598,13 +644,13 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
             <span class="badge" id="berandaKelasBadge">Kelas</span>
             <span class="tier-pill" id="berandaTierBadge">Thalib Pemula</span>
           </div>
-          <h2 style="font-size:17px;font-weight:800;margin-top:6px" id="berandaNamaTitle"></h2>
+          <h2 style="font-size:calc(17px*var(--ts,1));font-weight:800;margin-top:6px" id="berandaNamaTitle"></h2>
         </div>
         <div style="display:flex;gap:6px"><button type="button" class="btn btn-sm" id="btnBukaSandi">Ubah Sandi</button><button type="button" class="btn btn-sm" id="btnKeluar">Keluar</button></div>
       </div>
       <div class="neu-inset" style="padding:13px">
         <div class="row">
-          <div><div style="font-size:10.5px;color:var(--tx2);font-weight:700;letter-spacing:.04em">TOTAL KOIN TERKUMPUL</div><div class="gold-text" style="font-size:24px;font-weight:800;font-variant-numeric:tabular-nums" id="berandaTotalKoin">0 Koin</div><div style="font-size:11px;color:var(--tx3)" id="berandaPendingInfo"></div><button type="button" class="btn btn-sm" id="btnBukaResetPoin" style="margin-top:8px">Reset Poin Saya</button></div>
+          <div><div style="font-size:calc(10.5px*var(--ts,1));color:var(--tx2);font-weight:700;letter-spacing:.04em">TOTAL KOIN TERKUMPUL</div><div class="gold-text" style="font-size:calc(24px*var(--ts,1));font-weight:800;font-variant-numeric:tabular-nums" id="berandaTotalKoin">0 Koin</div><div style="font-size:calc(11px*var(--ts,1));color:var(--tx3)" id="berandaPendingInfo"></div><button type="button" class="btn btn-sm" id="btnBukaResetPoin" style="margin-top:8px">Reset Poin Saya</button></div>
           <button type="button" class="btn btn-primary" data-goto="kuis">Main Kuis</button>
         </div>
         <div id="berandaTierProgress"></div>
@@ -617,7 +663,7 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
     <div class="neu-card" id="berandaAbsensiSummary"></div>
     <div class="grid-4" style="margin-bottom:14px" id="berandaAbsensiGrid"></div>
     <div class="neu-card">
-      <div class="row" style="margin-bottom:12px"><h3 style="font-size:14.5px;font-weight:800">Podium <span class="gold-text">Juara Koin</span></h3><span class="badge" id="berandaMyRankBadge">Peringkat #-</span></div>
+      <div class="row" style="margin-bottom:12px"><h3 style="font-size:calc(14.5px*var(--ts,1));font-weight:800">Podium <span class="gold-text">Juara Koin</span></h3><span class="badge" id="berandaMyRankBadge">Peringkat #-</span></div>
       <div id="berandaMyRank"></div><div id="berandaPodiumContainer"></div><div id="berandaTopLeaderboard"></div>
     </div>
   </section>
@@ -635,18 +681,18 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
 
     <div id="quizLobbyView">
       <div class="neu-card">
-        <h3 style="font-size:15px;font-weight:800;margin-bottom:6px">Kumpulkan Koin Sebanyak-Banyaknya!</h3>
-        <p style="font-size:12px;color:var(--tx2);margin-bottom:12px">Setiap jawaban benar menambah koin. Jika keluar di tengah permainan, koin yang sudah didapat tetap tersimpan dan dijumlahkan ke saldo sebelumnya. Satu sesi berisi maksimal <strong id="maxSoalInfo">10</strong> soal acak. Jawaban salah mengurangi <strong id="penaltiInfo">5</strong> koin (saldo tidak akan di bawah 0).</p>
+        <h3 style="font-size:calc(15px*var(--ts,1));font-weight:800;margin-bottom:6px">Kumpulkan Koin Sebanyak-Banyaknya!</h3>
+        <p style="font-size:calc(12px*var(--ts,1));color:var(--tx2);margin-bottom:12px">Setiap jawaban benar menambah koin. Jika keluar di tengah permainan, koin yang sudah didapat tetap tersimpan dan dijumlahkan ke saldo sebelumnya. Satu sesi berisi maksimal <strong id="maxSoalInfo">10</strong> soal acak. Jawaban salah mengurangi <strong id="penaltiInfo">5</strong> koin (saldo tidak akan di bawah 0).</p>
         <div class="grid-2" style="margin-bottom:12px">
-          <div class="neu-inset" style="padding:10px 12px"><div style="font-size:10.5px;font-weight:600;color:var(--tx2);text-transform:uppercase">Koin Sebelumnya</div><div class="gold-text" style="font-size:18px;font-weight:800;margin-top:2px" id="lobbyKoinLama">0 Koin</div></div>
-          <div class="neu-inset" style="padding:10px 12px"><div style="font-size:10.5px;font-weight:600;color:var(--tx2);text-transform:uppercase">Bank Soal</div><div style="font-size:18px;font-weight:800;margin-top:2px" id="lobbyJumlahSoal">0 Soal</div></div>
+          <div class="neu-inset" style="padding:10px 12px"><div style="font-size:calc(10.5px*var(--ts,1));font-weight:600;color:var(--tx2);text-transform:uppercase">Koin Sebelumnya</div><div class="gold-text" style="font-size:calc(18px*var(--ts,1));font-weight:800;margin-top:2px" id="lobbyKoinLama">0 Koin</div></div>
+          <div class="neu-inset" style="padding:10px 12px"><div style="font-size:calc(10.5px*var(--ts,1));font-weight:600;color:var(--tx2);text-transform:uppercase">Bank Soal</div><div style="font-size:calc(18px*var(--ts,1));font-weight:800;margin-top:2px" id="lobbyJumlahSoal">0 Soal</div></div>
         </div>
         <label>Filter Materi / Kitab Soal</label>
         <div class="pill-group" id="quizCategoryPills"></div>
         <button type="button" class="btn btn-primary btn-block" id="btnMulai">Mulai Main & Kumpulkan Koin</button>
       </div>
       <div class="neu-card">
-        <div class="row" style="margin-bottom:12px"><h3 style="font-size:14.5px;font-weight:800">Leaderboard <span class="gold-text">Klasemen Koin</span></h3><span class="badge" id="kuisTotalPesertaBadge">0 Santri</span></div>
+        <div class="row" style="margin-bottom:12px"><h3 style="font-size:calc(14.5px*var(--ts,1));font-weight:800">Leaderboard <span class="gold-text">Klasemen Koin</span></h3><span class="badge" id="kuisTotalPesertaBadge">0 Santri</span></div>
         <div id="kuisMyRank"></div><div id="kuisKelasPills"></div><div id="kuisPodiumContainer"></div><div id="kuisFullLeaderboard"></div>
       </div>
     </div>
@@ -655,8 +701,8 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
       <div class="neu-card">
         <div class="row" style="margin-bottom:8px"><span class="badge" id="playProgressBadge">Soal 1/10</span><span class="badge urgent" id="playSessionCoinBadge">0 Koin Sesi Ini</span></div>
         <div class="bar-track" style="margin-bottom:14px"><div class="bar-fill" id="playProgressBar" style="width:0"></div></div>
-        <div style="font-size:11px;color:var(--tx2);margin-bottom:4px" id="playSoalKategori"></div>
-        <div style="font-size:15.5px;font-weight:700;margin-bottom:14px" id="playSoalTeks"></div>
+        <div style="font-size:calc(11px*var(--ts,1));color:var(--tx2);margin-bottom:4px" id="playSoalKategori"></div>
+        <div style="font-size:calc(15.5px*var(--ts,1));font-weight:700;margin-bottom:14px" id="playSoalTeks"></div>
         <div id="playOptionsList"></div>
         <div class="explain" id="playFeedback"></div>
         <div class="explain-note" id="playExplainNote"></div>
@@ -670,13 +716,13 @@ main{max-width:520px;margin:0 auto;padding:8px 14px 12px}
     <div id="quizResultView" style="display:none">
       <div class="neu-card" style="text-align:center;padding:22px 16px">
         <span class="badge urgent" style="margin-bottom:8px" id="resHeaderBadge">Sesi Kuis Selesai</span>
-        <h3 style="font-size:18px;font-weight:800;margin-bottom:4px" id="resHeaderTitle"></h3>
-        <p style="font-size:12px;color:var(--tx2);margin-bottom:16px" id="resSyncStatusText"></p>
+        <h3 style="font-size:calc(18px*var(--ts,1));font-weight:800;margin-bottom:4px" id="resHeaderTitle"></h3>
+        <p style="font-size:calc(12px*var(--ts,1));color:var(--tx2);margin-bottom:16px" id="resSyncStatusText"></p>
         <div class="neu-inset" style="padding:14px;margin-bottom:14px;text-align:left">
-          <div class="row" style="padding:5px 0;font-size:13px"><span style="color:var(--tx2)">Koin Sebelumnya</span><strong id="resKoinLama"></strong></div>
-          <div class="row" style="padding:5px 0;font-size:13px"><span style="color:var(--tx2)">Koin Sesi Ini</span><strong id="resKoinBaru"></strong></div>
+          <div class="row" style="padding:5px 0;font-size:calc(13px*var(--ts,1))"><span style="color:var(--tx2)">Koin Sebelumnya</span><strong id="resKoinLama"></strong></div>
+          <div class="row" style="padding:5px 0;font-size:calc(13px*var(--ts,1))"><span style="color:var(--tx2)">Koin Sesi Ini</span><strong id="resKoinBaru"></strong></div>
           <div style="border-top:1px solid var(--border);margin:6px 0"></div>
-          <div class="row" style="padding:5px 0;font-size:15px"><strong>Total Koin Sekarang</strong><strong class="gold-text" id="resKoinTotal"></strong></div>
+          <div class="row" style="padding:5px 0;font-size:calc(15px*var(--ts,1))"><strong>Total Koin Sekarang</strong><strong class="gold-text" id="resKoinTotal"></strong></div>
         </div>
         <div class="grid-2" style="margin-bottom:14px">
           <div class="stat-box"><div class="stat-val" style="color:var(--ok)" id="resBenarCount">0</div><div class="stat-lbl">Jawaban Benar</div></div>
@@ -972,7 +1018,7 @@ function renderTierCardHTML(santri, coins) {
           <b>${pct}%</b>
         </div>
         <div class="bar-track" style="height:6px;margin-top:5px"><div class="bar-fill" style="width:${pct}%"></div></div>
-        <div style="font-size:10.5px;color:var(--tx3);margin-top:4px">Kurang <strong>${remaining.toLocaleString("id-ID")}</strong> koin lagi</div>
+        <div style="font-size:calc(10.5px*var(--ts,1));color:var(--tx3);margin-top:4px">Kurang <strong>${remaining.toLocaleString("id-ID")}</strong> koin lagi</div>
       </div>`
     : `<div class="tier-next-box">
         <div class="tier-next-row">
@@ -1512,10 +1558,10 @@ function cariSantri(teks) {
 function cekNamaSantriLive() {
   const box = $("loginKoinPreview"), v = $("loginNamaInput").value;
   const s = cariSantri(v);
-  const L = t => `<span style="font-size:12px;color:var(--tx2)">${t}</span>`;
-  if (!v.trim()) box.innerHTML = L("Status Akun") + `<strong style="font-size:13px">Ketik nama Anda di atas</strong>`;
-  else if (s) box.innerHTML = L(`${esc(s.nama)} (${esc(s.kelas || "Umum")})`) + `<strong class="gold-text" style="font-size:14px">${getKoinSantri(s.id).toLocaleString("id-ID")} Koin</strong>`;
-  else box.innerHTML = L("Nama belum cocok") + `<strong style="font-size:12px">Periksa ejaan nama</strong>`;
+  const L = t => `<span style="font-size:calc(12px*var(--ts,1));color:var(--tx2)">${t}</span>`;
+  if (!v.trim()) box.innerHTML = L("Status Akun") + `<strong style="font-size:calc(13px*var(--ts,1))">Ketik nama Anda di atas</strong>`;
+  else if (s) box.innerHTML = L(`${esc(s.nama)} (${esc(s.kelas || "Umum")})`) + `<strong class="gold-text" style="font-size:calc(14px*var(--ts,1))">${getKoinSantri(s.id).toLocaleString("id-ID")} Koin</strong>`;
+  else box.innerHTML = L("Nama belum cocok") + `<strong style="font-size:calc(12px*var(--ts,1))">Periksa ejaan nama</strong>`;
 }
 
 function masukSantri() {
@@ -1609,12 +1655,12 @@ function renderPengumuman() {
         <div style="min-width:0;flex:1">
           <div style="display:flex;align-items:center;gap:6px;margin-bottom:4px">
             <span class="badge ${isNew || top.penting ? "urgent" : ""}">${isNew ? "Pengumuman Baru" : (top.penting ? "Penting" : esc(top.kategori || "Pengumuman"))}</span>
-            ${top.tanggal ? `<span style="font-size:11px;color:var(--tx3)">${esc(top.tanggal)}</span>` : ""}
+            ${top.tanggal ? `<span style="font-size:calc(11px*var(--ts,1));color:var(--tx3)">${esc(top.tanggal)}</span>` : ""}
           </div>
-          <div style="font-size:14px;font-weight:800;margin-bottom:2px">${esc(top.judul)}</div>
-          ${preview ? `<div style="font-size:12px;color:var(--tx2)">${esc(preview)}</div>` : ""}
+          <div style="font-size:calc(14px*var(--ts,1));font-weight:800;margin-bottom:2px">${esc(top.judul)}</div>
+          ${preview ? `<div style="font-size:calc(12px*var(--ts,1));color:var(--tx2)">${esc(preview)}</div>` : ""}
         </div>
-        <span class="gold-text" style="font-size:11px;font-weight:700;white-space:nowrap">Lihat &rsaquo;</span>
+        <span class="gold-text" style="font-size:calc(11px*var(--ts,1));font-weight:700;white-space:nowrap">Lihat &rsaquo;</span>
       </div>`;
     }
   }
@@ -1627,10 +1673,10 @@ function renderPengumuman() {
             <span class="badge ${p.penting ? "urgent" : ""}">${esc(p.kategori || (p.penting ? "Penting" : "Umum"))}</span>
             ${!seen.has(p.id) ? `<span class="badge urgent">Baru</span>` : ""}
           </div>
-          <span style="font-size:11px;color:var(--tx3)">${esc(p.tanggal)}</span>
+          <span style="font-size:calc(11px*var(--ts,1));color:var(--tx3)">${esc(p.tanggal)}</span>
         </div>
-        <h3 style="font-size:15px;font-weight:800;margin-bottom:6px">${esc(p.judul)}</h3>
-        <p style="font-size:13px;color:var(--tx2);white-space:pre-line">${esc(p.isi)}</p>
+        <h3 style="font-size:calc(15px*var(--ts,1));font-weight:800;margin-bottom:6px">${teksArab(esc(p.judul))}</h3>
+        <p style="font-size:calc(13px*var(--ts,1));color:var(--tx2);white-space:pre-line">${teksArab(esc(p.isi))}</p>
       </div>`).join("")
     : `<div class="neu-card empty">Belum ada pengumuman dari guru pengajian.</div>`;
 }
@@ -1959,7 +2005,7 @@ function renderBeranda() {
   const c = { Hadir: 0, Izin: 0, Sakit: 0, Alpa: 0 };
   Object.keys(ab).forEach(k => { const st = (ab[k] || {})[s.id]; if (st in c) c[st]++; });
   const tot = c.Hadir + c.Izin + c.Sakit + c.Alpa, pct = tot ? Math.round(c.Hadir / tot * 100) : 0;
-  $("berandaAbsensiSummary").innerHTML = `<div class="row"><div><div style="font-size:14px;font-weight:800">Kehadiran Pengajian</div><div style="font-size:11px;color:var(--tx2)">Hadir ${c.Hadir} dari ${tot} sesi pengajian</div></div><div class="gold-text" style="font-size:21px;font-weight:800">${pct}%</div></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>`;
+  $("berandaAbsensiSummary").innerHTML = `<div class="row"><div><div style="font-size:calc(14px*var(--ts,1));font-weight:800">Kehadiran Pengajian</div><div style="font-size:calc(11px*var(--ts,1));color:var(--tx2)">Hadir ${c.Hadir} dari ${tot} sesi pengajian</div></div><div class="gold-text" style="font-size:calc(21px*var(--ts,1));font-weight:800">${pct}%</div></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>`;
   $("berandaAbsensiGrid").innerHTML = Object.keys(c).map(k => `<div class="stat-box"><div class="stat-val ${k === "Hadir" ? "gold-text" : ""}">${c[k]}</div><div class="stat-lbl">${k}</div></div>`).join("");
 
   const rk = buildCombinedLeaderboard(), my = rk.findIndex(r => r.santriId === s.id);
@@ -2027,12 +2073,12 @@ function renderPertanyaanAktif() {
   $("playSessionCoinBadge").textContent = `${fmtKoin(sessionKoin).toLocaleString("id-ID")} Koin Sesi Ini`;
   $("playProgressBar").style.width = `${Math.round(currentQIndex / total * 100)}%`;
   $("playSoalKategori").textContent = `${q.kategori || "Umum"} • Benar +${(num(q.poin) || 100).toLocaleString("id-ID")} • Salah -${getPenalti().toLocaleString("id-ID")} Koin`;
-  $("playSoalTeks").textContent = q.pertanyaan;
+  $("playSoalTeks").innerHTML = teksArab(esc(q.pertanyaan));
   $("playFeedback").textContent = "";
   $("playFeedback").style.color = "";
   $("playExplainNote").style.display = "none";
   $("playExplainNote").textContent = "";
-  $("playOptionsList").innerHTML = q.opsi.map((o, i) => `<button type="button" class="quiz-option" data-opt="${i}"><span class="quiz-opt-letter">${"ABCDE"[i] || i + 1}</span><span>${esc(o)}</span></button>`).join("");
+  $("playOptionsList").innerHTML = q.opsi.map((o, i) => `<button type="button" class="quiz-option" data-opt="${i}"><span class="quiz-opt-letter">${"ABCDE"[i] || i + 1}</span><span>${teksArab(esc(o))}</span></button>`).join("");
   $("btnNextSoal").textContent = "Periksa Jawaban";
 }
 
@@ -2082,7 +2128,7 @@ async function lanjutSoalBerikutnya() {
     fb.style.color = kunci < 0 ? "var(--tx2)" : benar ? "var(--ok)" : "var(--bad)";
     const noteText = q.penjelasan || q.pembahasan || "";
     if (noteText) {
-      $("playExplainNote").textContent = "Pembahasan: " + noteText;
+      $("playExplainNote").innerHTML = teksArab(esc("Pembahasan: " + noteText));
       $("playExplainNote").style.display = "block";
     }
     $("playSessionCoinBadge").textContent = `${fmtKoin(sessionKoin).toLocaleString("id-ID")} Koin Sesi Ini`;
@@ -2163,7 +2209,7 @@ function renderMateri() {
     ? list.map(m => {
         const topik = getMateriTopik(m);
         const subBadge = m.kitab && m.kitab !== topik && m.kitab !== "Umum" ? `<span class="badge">${esc(m.kitab)}</span>` : "";
-        return `<div class="neu-card"><div class="row" style="margin-bottom:6px"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="badge">${esc(topik)}</span>${subBadge}</div><span style="font-size:11px;color:var(--tx3)">${esc(m.tanggal)}</span></div><h3 style="font-size:15px;font-weight:800;margin-bottom:6px">${esc(m.judul || "Materi")}</h3><p style="font-size:13px;color:var(--tx2);white-space:pre-line">${esc(m.isi)}</p></div>`;
+        return `<div class="neu-card"><div class="row" style="margin-bottom:6px"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="badge">${esc(topik)}</span>${subBadge}</div><span style="font-size:calc(11px*var(--ts,1));color:var(--tx3)">${esc(m.tanggal)}</span></div><h3 style="font-size:calc(15px*var(--ts,1));font-weight:800;margin-bottom:6px">${teksArab(esc(m.judul || "Materi"))}</h3><p style="font-size:calc(13px*var(--ts,1));color:var(--tx2);white-space:pre-line">${teksArab(esc(m.isi))}</p></div>`;
       }).join("")
     : `<div class="neu-card empty">Belum ada materi pengajian yang ditambahkan guru.</div>`;
 }
@@ -2173,7 +2219,7 @@ function renderRiwayat() {
   if (!s) return;
   const ab = appState.absensi || {}, logs = [];
   Object.keys(ab).sort().reverse().forEach(k => { const st = (ab[k] || {})[s.id]; if (st) { const [tgl, sesi] = k.split("_"); logs.push({ tgl, sesi, st }); } });
-  $("riwayatLogsContainer").innerHTML = logs.length ? `<div class="neu-card">` + logs.map(r => `<div class="row" style="padding:10px 0;border-bottom:1px solid var(--border);font-size:13px"><div><strong>${esc(r.tgl)}</strong><span style="font-size:11px;color:var(--tx2);display:block">Sesi: ${esc(r.sesi || "-")}</span></div><span class="badge ${r.st === "Hadir" ? "me" : ""}">${esc(r.st)}</span></div>`).join("") + `</div>`
+  $("riwayatLogsContainer").innerHTML = logs.length ? `<div class="neu-card">` + logs.map(r => `<div class="row" style="padding:10px 0;border-bottom:1px solid var(--border);font-size:calc(13px*var(--ts,1))"><div><strong>${esc(r.tgl)}</strong><span style="font-size:calc(11px*var(--ts,1));color:var(--tx2);display:block">Sesi: ${esc(r.sesi || "-")}</span></div><span class="badge ${r.st === "Hadir" ? "me" : ""}">${esc(r.st)}</span></div>`).join("") + `</div>`
     : `<div class="neu-card empty">Belum ada riwayat kehadiran tercatat.</div>`;
 }
 
@@ -2376,6 +2422,28 @@ $("btnRefresh").onclick = () => refreshApp(true);
   document.addEventListener("visibilitychange", hide);
   let hideT = null;
   window.addEventListener("touchmove", () => { clearTimeout(hideT); hideT = setTimeout(hide, 2000); }, { passive: true });
+})();
+
+// ===================== PENGATURAN TEKS =====================
+function teksArab(html) {
+  return String(html).replace(/[\u0600-\u06FF\u0750-\u077F](?:[\u0600-\u06FF\u0750-\u077F \u2190-\u2193«»().:\-]*[\u0600-\u06FF\u0750-\u077F])?/g, '<span class="ar-t">$&</span>');
+}
+(function () {
+  let t = bacaTeks();
+  const el = id => document.getElementById(id);
+  const isi = () => {
+    el("tsUkuran").value = t.ukuran; el("tsArab").value = t.arab; el("tsJarak").value = t.jarak; el("tsFont").value = t.font;
+    el("tsUkuranVal").textContent = Math.round(t.ukuran * 100) + "%";
+    el("tsArabVal").textContent = Math.round(t.arab * 100) + "%";
+    el("tsJarakVal").textContent = Number(t.jarak).toFixed(1);
+  };
+  const simpan = () => { terapkanTeks(t); isi(); try { localStorage.setItem(TEKS_KEY, JSON.stringify(t)); } catch (e) {} };
+  el("btnTeks").onclick = () => { isi(); el("modalTeks").classList.add("open"); };
+  el("btnTutupTeks").onclick = () => el("modalTeks").classList.remove("open");
+  el("modalTeks").addEventListener("click", e => { if (e.target === el("modalTeks")) el("modalTeks").classList.remove("open"); });
+  [["tsUkuran", "ukuran"], ["tsArab", "arab"], ["tsJarak", "jarak"]].forEach(([id, k]) => el(id).addEventListener("input", e => { t[k] = Number(e.target.value); simpan(); }));
+  el("tsFont").addEventListener("change", e => { t.font = e.target.value; simpan(); });
+  el("btnResetTeks").onclick = () => { t = { ...TEKS_AWAL }; simpan(); };
 })();
 </script>
 </body>
